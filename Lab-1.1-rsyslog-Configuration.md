@@ -2,9 +2,9 @@
 
 Configuring a syslog server and client using Rsyslog involves several steps to ensure proper log management. This tech journal entry documents the essential commands and configuration steps for both the Rsyslog server and client.
 
-# Rsyslog Server Configuration
+          **Rsyslog Server Configuration**
 
-**Firewall Configuration**
+# Firewall Configuration
 
 - sudo firewall-cmd --add-port 514/tcp --permanent
 
@@ -12,7 +12,7 @@ Configuring a syslog server and client using Rsyslog involves several steps to e
 
 - sudo firewall-cmd --reload
 
-**Modify Rsyslog Configuration**
+# Modify Rsyslog Configuration
 
 Uncomment lines under "Provides UDP/TCP syslog reception" in /etc/rsyslog.conf, then continue:
 
@@ -20,17 +20,17 @@ Uncomment lines under "Provides UDP/TCP syslog reception" in /etc/rsyslog.conf, 
 
 - netstat -tupan | grep 514
 
-**Rsyslog Client Configuration**
+               **Rsyslog Client Configuration**
 
-**Install Rsyslog**
+# Install Rsyslog
 
 - sudo yum install rsyslog
 
-**Enable Rsyslog Service**
+# Enable Rsyslog Service
 
 - sudo systemctl enable rsyslog
 
-**Configure Rsyslog Client**
+# Configure Rsyslog Client
 
 - sudo echo "user.notice @172.16.50.5" > /etc/rsyslog.d/sec350.conf
 
