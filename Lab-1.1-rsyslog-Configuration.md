@@ -2,7 +2,7 @@
 
 Configuring a syslog server and client using Rsyslog involves several steps to ensure proper log management. This tech journal entry documents the essential commands and configuration steps for both the Rsyslog server and client.
 
-          **Rsyslog Server Configuration**
+          Rsyslog Server Configuration
 
 # Firewall Configuration
 
@@ -20,7 +20,7 @@ Uncomment lines under "Provides UDP/TCP syslog reception" in /etc/rsyslog.conf, 
 
 - netstat -tupan | grep 514
 
-               **Rsyslog Client Configuration**
+               Rsyslog Client Configuration
 
 # Install Rsyslog
 
