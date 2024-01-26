@@ -44,7 +44,7 @@ I didn't need to but you might, if so follow the commands below:
 
             Use the command: "show int" in order to see them all after you configured them
 
-            Use the command: "delete interfaces ethernet [interface] address IPADDRESS/MASK"
+            Use the command: "delete interfaces ethernet [interface] address IPADDRESS/MASK" if you need to delete one
 
 # Set Default Gateway and DNS Server
 
