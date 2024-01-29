@@ -1,12 +1,6 @@
 ## Tech Journal: Time Settings for System Logs
 
-In this tech journal, we will address the issue of inconsistent time recording across various systems, specifically focusing on Ubuntu and 
-
-Rocky Linux. The lack of timezone information within syslog entries can make it challenging to establish a cohesive timeline for events across
-
-different log sources and time zones. The goal is to standardize time settings, improve timestamp fidelity, and capture timezone information 
-
-in syslog entries.
+In this tech journal, we will address the issue of inconsistent time recording across various systems, specifically focusing on Ubuntu and Rocky Linux. The lack of timezone information within syslog entries can make it challenging to establish a cohesive timeline for events across different log sources and time zones. The goal is to standardize time settings, improve timestamp fidelity, and capture timezone information in syslog entries.
 
 # RW01 (Ubuntu)
 
