@@ -26,15 +26,24 @@ Generate SSH key pair
 
           ssh-keygen -t rsa -b 2048
 
+<img width="495" alt="image" src="https://github.com/IronMansDaughter/Sec-350/assets/90567442/c575db92-b905-4603-8010-982606764886">
+
+
 **Copy Public Key to web01 and log01:**
 
 Copy public key to web01
 
           ssh-copy-id vyos@web01
 
+<img width="828" alt="image" src="https://github.com/IronMansDaughter/Sec-350/assets/90567442/a6c135e0-9668-4fa3-bfb7-015cfbf16bab">
+
+
 Copy public key to log01
 
           ssh-copy-id vyos@log01
+
+<img width="819" alt="image" src="https://github.com/IronMansDaughter/Sec-350/assets/90567442/3d95fa2d-c839-48b8-95f7-0d73d7327443">
+
 
 # Logging authpriv Messages on Linux Systems
 
@@ -56,42 +65,27 @@ Restart rsyslog service
 
           sudo systemctl restart rsyslog
 
-# Rsyslog Configuration Updates
+# Log Organization
 
-Server Side Configuration:
+Reapply # comments to the /etc/rsyslog.conf file on log01: See screenshot below to compare:
 
-**Rsyslog Server (e.g., log01):**
+<img width="572" alt="image" src="https://github.com/IronMansDaughter/Sec-350/assets/90567442/83c71610-207a-4e55-adef-abfdaf925755">
 
-Create a drop-in configuration file
+# Custom rsyslog drop in file
 
-           sudo nano /etc/rsyslog.d/01-web01.conf
+Make sure to be in the /rsyslog.d directory and then type this command:
 
-Add configuration to forward auth logs from web01
+           wget http://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf
 
-           if $programname == 'sshd' and $syslogseverity <= '6' then @<web01_ip>:514 
-           & stop
+The config file should be saved to /etc/rsyslog.d
 
-Save and exit
-
-Restart rsyslog service
+Restart rsyslog
 
            sudo systemctl restart rsyslog
 
-**Client Side Configuration (web01):**
+Screenshot below shows commands for testing:
 
-Edit rsyslog configuration file
-
-           sudo nano /etc/rsyslog.conf
-
-Add the following lines to forward logs to log01
-           auth.* @<log01_ip>:514
-           & stop
-
-Save and exit
-
-Restart rsyslog service
-
-           sudo systemctl restart rsyslog
+<img width="688" alt="image" src="https://github.com/IronMansDaughter/Sec-350/assets/90567442/12c6becf-e910-4e97-9c8f-ad08230a517d">
 
 # Article 5: Forwarding VyOS Authentication Events to a Remote Syslog Server
 
