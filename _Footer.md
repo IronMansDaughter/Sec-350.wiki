@@ -1,1 +1,1 @@
-<img width="1440" alt="image" src="https://github.com/IronMansDaughter/Sec-350/assets/90567442/65a84100-b191-41c4-a9cc-ce28ac81cbb6">
+<img width="876" alt="image" src="https://github.com/IronMansDaughter/Sec-350/assets/90567442/1383dda3-ab92-4b1b-8f6b-2b98fcb1f000">
