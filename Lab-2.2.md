@@ -18,7 +18,7 @@ Save the configuration
 
          save
 
-# Implementing SSH Key-based Authentication in SYS Classes
+# Implementing SSH Key-based Authentication
 
 **Generate SSH Key Pair on mgmt01:**
 
