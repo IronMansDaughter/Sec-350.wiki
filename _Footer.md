@@ -1,1 +1,1 @@
-<img width="876" alt="image" src="https://github.com/IronMansDaughter/Sec-350/assets/90567442/1383dda3-ab92-4b1b-8f6b-2b98fcb1f000">
+Info Provided by Janelle Fisher
