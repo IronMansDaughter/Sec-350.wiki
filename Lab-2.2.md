@@ -59,7 +59,7 @@ Add the following line to log authpriv messages
 
 Save and exit
 
-**Restart rsyslog Service:**
+**Restarting the rsyslog Service:**
 
 Restart rsyslog service
 
