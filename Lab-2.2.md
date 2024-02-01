@@ -109,6 +109,7 @@ Save the configuration
 # Reflections on Difficulties and Observations
 
 Firewall settings: Ensure that firewalls on VyOS, web01, and log01 allow necessary traffic for SSH and syslog.
+
 Permission issues: Verify correct permissions for SSH key files and log directories.
+
 Testing: Regularly test the configuration changes to catch any issues early on.
-This comprehensive guide aims to empower administrators to enhance security, implement SSH key-based authentication, configure syslog for monitoring, and seamlessly forward authentication events across network devices.
