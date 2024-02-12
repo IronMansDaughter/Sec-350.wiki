@@ -20,7 +20,7 @@ Once you get your username and password you can then go onto your mgmt01 box and
 
 <img width="560" alt="image" src="https://github.com/IronMansDaughter/Sec-350/assets/90567442/f925373c-6e03-4352-b194-7596432d726f">
 
-# Agent installation
+# Agent installation - Web01
 
 Requires a group, which in this scenario would be our "linux" group:
 
