@@ -1,6 +1,6 @@
 # Lab 4.1 Network Firewalls 1
 
-# Fw01 Configurations HERE!!!!!!!!!!!!
+#[Fw01 Configurations HERE!!!!!!!!!!](https://github.com/IronMansDaughter/Sec-350/blob/main/Week%204/fw01)
 
 # FW-mgmt Configurations HERE!!!!!!!!!
 
