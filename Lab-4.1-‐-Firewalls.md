@@ -82,17 +82,9 @@ This command allows you to generate the list of all your configs which is super 
 
           show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"
 
+# Reflection:
 
-
-
-
-
-
-
-
-
-
-
+Lab 4.1 on Network Firewalls provided a challenging yet insightful exploration into firewall management using VyOS. Throughout the lab, tasks such as enabling RIP routing, version management, firewall zone creation, rule establishment, and debugging were undertaken, each offering valuable lessons in network security. Configuring RIP routing facilitated dynamic routing, while version management underscored the significance of software updates for optimal performance and security. Creating firewall zones and rules organized policies effectively, ensuring granular control over network traffic while debugging processes helped identify and rectify configuration errors. Exporting VyOS configurations streamlined documentation and future troubleshooting. Overall, the lab reinforced fundamental concepts of firewall management, highlighting the importance of meticulous planning, diligent implementation, and continuous monitoring in maintaining robust network security.
 
 
 
