@@ -2,7 +2,7 @@
 
 #[Fw01 Configurations HERE!!!!!!!!!!](https://github.com/IronMansDaughter/Sec-350/blob/main/Week%204/fw01)
 
-# FW-mgmt Configurations HERE!!!!!!!!!
+[Fw-mgmt Configurations HERE!!!!!!!!!](https://github.com/IronMansDaughter/Sec-350/blob/main/Week%204/fw-mgmt)
 
 **Configuring RIP**
 
