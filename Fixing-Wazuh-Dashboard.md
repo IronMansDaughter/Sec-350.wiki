@@ -1,6 +1,6 @@
 ## This is how to quickly fix the Wazuh Dashboard
 
-Just follow these commands and input them on your WAZUH SERVER!!!!!!! No other box casue you'll fuck shit up
+Just follow these commands and input them on your WAZUH SERVER!!!!!!! No other box cause you'll fuck shit up
 
 I'm not going to explain how I figure shit out, just input the following commands:
 
