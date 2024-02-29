@@ -14,6 +14,10 @@ Next we need to reload the daemon and the enable and start it, follow these comm
 
 Also its going to ask you to pick a specific user to complete these actions with, make sure the user you pick has admin privilege's and can change shit.
 
+
+
+
+Additional info on Wazuh indexer: https://documentation.wazuh.com/current/installation-guide/wazuh-indexer/step-by-step.html#configuring-the-wazuh-indexer
          systemctl daemon-reload
 
          systemctl enable wazuh-indexer
