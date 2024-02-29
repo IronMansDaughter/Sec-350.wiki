@@ -24,4 +24,4 @@ This will take a minute or so to start so don't worry.
 
 Once that's completed go back onto mgmt01 and then reload or get to the wazuh address: https://172.16.200.10
 
-Everything should be fixed now!!!! Just log in with your user name and password 😸 
+Everything should be fixed now!!!! Just log in with your username and password 😸 
