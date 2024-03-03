@@ -50,6 +50,8 @@ Now use this command to make sure the osquery daemon is enabled to run on startu
 
 # Enabling osquery Integration in Wazuh
 
+Go onto your mgmt01 box and login into your Wazuh account.
+
 Go to your wazuh dashboard and then navigate to `Settings > Modules > Threat Detection & Response` and enable OSQuery with the toggle switch:
 
 ![image](https://github.com/IronMansDaughter/Sec-350/assets/90567442/db7c59d1-daab-4d31-be64-27387673cd5a)
@@ -57,7 +59,7 @@ Go to your wazuh dashboard and then navigate to `Settings > Modules > Threat Det
 ![image](https://github.com/IronMansDaughter/Sec-350/assets/90567442/3b04f4bc-dff7-4b99-9e3f-0b5c45daa546)
 
 
-# Back On Web 01:
+# Back On Web-01 agent:
 
 Access the Wazuh config file `/var/ossec/etc/ossec.conf` by usin nano:
 
