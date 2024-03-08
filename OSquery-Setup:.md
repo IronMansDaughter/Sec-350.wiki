@@ -63,7 +63,8 @@ Go to your wazuh dashboard and then navigate to `Settings > Modules > Threat Det
 
 Access the Wazuh config file `/var/ossec/etc/ossec.conf` by usin nano:
 
-          nano /var/ossec/etc/ossec.conf
+`nano /var/ossec/etc/ossec.conf`
+
 
           <!-- Osquery integration -->
           <wodle name="osquery">
@@ -71,7 +72,7 @@ Access the Wazuh config file `/var/ossec/etc/ossec.conf` by usin nano:
 
 Make sure the `disabled `attribute is set to `no `like in the code above ⏫ 
 
-**Now simply restart the wazuh-agent and your osquery should be all setup and you can view it inn your wazuh dashboard under: `Modules > Threat detection and response > Osquery > Events > Click the down arrow on your agent in the dashboard to see the table`**
+**Now simply restart the wazuh-agent and your osquery should be all setup and you can view it in your wazuh dashboard under: `Modules > Threat detection and response > Osquery > Events > Click the down arrow on your agent in the dashboard to see the table`**
 
 Your output should look like this:
 
