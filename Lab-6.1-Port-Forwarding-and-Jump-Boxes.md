@@ -1,4 +1,4 @@
-# Netplan configuration
+# Netplan configuration:
 
 Access your netplan config file on your jump box at this location:
 
