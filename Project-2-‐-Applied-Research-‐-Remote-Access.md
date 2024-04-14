@@ -107,13 +107,13 @@ This should have been previously done with the last lab - This can also be set u
 
 # Setting Up Jump
 
-**Update and Install ❤️ **
+**Update and Install** ❤️
 
         sudo apt update
 
         sudo apt install wireguard -y
 
-`Make sure you are doing everything with a privileged user aka a sudo user`
+`Make sure you are doing everything with a privileged user aka root`
 
 **Generate Keys - Server**
 
@@ -143,6 +143,8 @@ Make the wg0.conf file look like the configurations below:
         AllowedIPs = 192.168.0.2/32
 
 **Edit the Wireguard `client` Configurations with `nano` /etc/wireguard/client.conf**
+
+Make the client.conf file look like the configurations below:
 
          [Interface]
          PrivateKey = {INSERT THE CONTENTS OF '/etc/wireguard/client_private_key'}
