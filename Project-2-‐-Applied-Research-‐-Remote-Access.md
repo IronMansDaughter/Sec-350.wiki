@@ -175,7 +175,7 @@ First things first, we need to transfer the client.conf file from the jump box t
 
           (New-Object Net.WebClient).DownloadFile("https://download.wireguard.com/windows-client/wireguard-installer.exe", "$env:temp\wireguard-installer.exe") | Start-Process "$env:temp\wireguard-installer.exe"
 
-**Now that wireguard is installed we have the GUI available to us. **
+**Now that wireguard is installed we have the GUI available to us.**
 
 - screenshot showing the wireguard gui
 
