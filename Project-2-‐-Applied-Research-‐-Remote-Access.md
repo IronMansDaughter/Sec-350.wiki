@@ -107,31 +107,61 @@ This should have been previously done with the last lab - This can also be set u
 
 # Setting Up Jump
 
-**Note:** Our team decided to use the easier way of installation that is pretty much just automatic, however there is a manual way that you can use(but it's way more work so don't lol just use this method ❤️ )
+**Update and Install ❤️ **
 
-**Download Wireguard Script**
+        sudo apt update
 
-This is script that we found online and copied and pasted it to our github so we could use wget to get it onto our jump box. This script automates the process of install ... work smarter not harder... credits in references
+        sudo apt install wireguard -y
 
-**Script Link:** https://github.com/IronMansDaughter/Sec-350/blob/main/SetupFile-Wireguard.sh
+`Make sure you are doing everything with a privileged user aka a sudo user`
 
-**Command using wget on jump:**
+**Generate Keys - Server**
 
-          wget https://raw.githubusercontent.com/IronMansDaughter/Sec-350/main/SetupFile-Wireguard.sh
+         wg genkey | tee /etc/wireguard/server_private_key | wg pubkey > /etc/wireguard/server_public_key
 
-**Next we need to change the privileges' of script so we can actually run it**
+**Generate Keys - Client**
 
-          chmod +x SetupFile-Wireguard.sh
+        wg genkey | tee /etc/wireguard/client_private_key | wg pubkey > /etc/wireguard/client_public_key
 
-**Lastly we need to just run the script and then we're good to go **
+**Edit Wireguard `Server`Configurations with `nano` /etc/wireguard/wg0.conf**
 
-**Note:** Run the script with a privileged user aka a sudo user
+Make the wg0.conf file look like the configurations below:
 
-          ./SetupFile-Wireguard.sh
+        [Interface]
+        PrivateKey = {INSERT THE CONTENTS OF '/etc/wireguard/server_private_key'}
+        Address = 192.168.0.1/24
+        ListenPort = 51820
+        SaveConfig = true
+        PreUp = sysctl -w net.ipv4.ip_forward=1
+        PreUp = iptables -t nat -A PREROUTING -p tcp -d 192.168.0.1 --dport 3389 -j DNAT --to-destination 172.16.200.11:3389
+        PostDown = iptables -t nat -D PREROUTING -p tcp -d 192.168.0.1 --dport 3389 -j DNAT --to-destination 172.16.200.11:3389
+        PreUp = iptables -t nat -A POSTROUTING -o ens160 -j MASQUERADE
+        PostDown = iptables -t nat -D POSTROUTING -o ens160 -j MASQUERADE
 
-**Once the script runs successfully then you should see the success message written in bright green**
+        [Peer]
+        PublicKey = {INSERT THE CONTENTS OF '/etc/wireguard/client_public_key'}
+        AllowedIPs = 192.168.0.2/32
 
-- Insert screenshot of the success message to show that the script went well
+**Edit the Wireguard `client` Configurations with `nano` /etc/wireguard/client.conf**
+
+         [Interface]
+         PrivateKey = {INSERT THE CONTENTS OF '/etc/wireguard/client_private_key'}
+         Address = 192.168.0.2/24
+         ListenPort = 51820
+
+         [Peer]
+         PublicKey = {INSERT THE CONTENTS OF '/etc/wireguard/server_public_key'}
+         AllowedIPs = 192.168.0.1/32
+         Endpoint = 10.0.17.125:51820
+         PersistentKeepalive = 25
+
+`Now that we have the server and the client configurations edited and set up properly, we can now get out of using the root user`
+
+**Enable Wireguard Interface on Server**
+
+         sudo wg-quick up wg0
+
+- Insert a screenshot showing the command the and the interface
 
 # Setting Up Traveler02
 
