@@ -205,9 +205,8 @@ First things first, we need to transfer the client.conf file from the jump box t
 
 **YAY 😺 Everything is all set up and we can now open a RDP session to `172.16.200.11` - Need to set the RDP client to 192.168.0.1**
 
-Screenshot below displays our RDP session to our MGMT02 box!
 
-- Insert Screenshot here
+<img width="396" alt="image" src="https://github.com/IronMansDaughter/Sec-350/assets/90567442/d0de4edc-bcc1-4e18-bf3e-4d3143152170">
 
 
 # Research and References
