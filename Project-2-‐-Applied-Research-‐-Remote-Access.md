@@ -22,7 +22,7 @@ Open Source | Limited Protocol Support
 Cross platform between Linux and Windows | Dependency on UDP
 Strong Security
 
-# Link To Demo Video: 
+# Link To Demo Video: https://drive.google.com/file/d/1Zaei4JsnLN6cVinDbJ9E_X3hhXOLNTtK/view
 
 # Setting Up MGMT02
 
@@ -36,7 +36,7 @@ This should have been previously done with the last lab - This can also be set u
 
           Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
 
-- Screenshot here
+<img width="896" alt="image" src="https://github.com/IronMansDaughter/Sec-350/assets/90567442/04e57520-b489-4aea-9592-ea0f068da053">
 
 # Setting Up Edge02 - Firewall
 
@@ -179,13 +179,13 @@ Make the client.conf file look like the configurations below:
 
          sudo wg-quick up wg0
 
-- Insert a screenshot showing the command the and the interface
+<img width="1004" alt="image" src="https://github.com/IronMansDaughter/Sec-350/assets/90567442/604c44d0-0f9b-495f-99c0-b864b84ff4fa">
 
 # Setting Up Traveler02
 
 First things first, we need to transfer the client.conf file from the jump box to traveler02. In order to do this we invoked a ssh session and then copied the client.conf file and pasted it into an email on jump. We then sent the configuration file to yourself and then opened it via email on traveler02 and extracted the client.conf file content. Now we have the client.conf file on our traveler02 system as you can see in the screenshot below:
 
-- screenshot here
+<img width="1134" alt="image" src="https://github.com/IronMansDaughter/Sec-350/assets/90567442/497c4da2-eec3-4ebc-ba25-0122bfd451b4">
 
 **Installing Wireguard**
 
@@ -193,21 +193,21 @@ First things first, we need to transfer the client.conf file from the jump box t
 
 **Now that wireguard is installed we have the GUI available to us.**
 
-- screenshot showing the wireguard gui
+<img width="662" alt="image" src="https://github.com/IronMansDaughter/Sec-350/assets/90567442/edf3021e-e3f6-46ac-8540-45a30efcbea2">
 
 **Within the GUI click `Add Tunnel`, then select the `client.conf` file, click `open`, and then finally activate the interface.**
 
-- can insert screenshot here of clicking the client.conf file to show that we were selecting the tunnel
+<img width="862" alt="image" src="https://github.com/IronMansDaughter/Sec-350/assets/90567442/b4c60b61-d578-461a-aa34-206ec0a274d2">
 
 **Tunnel Activation**
 
-- insert screenshot on tunnel activation
+<img width="667" alt="image" src="https://github.com/IronMansDaughter/Sec-350/assets/90567442/68de80c4-5c62-42aa-bc10-4a4763118a0f">
 
 **YAY 😺 Everything is all set up and we can now open a RDP session to `172.16.200.11` - Need to set the RDP client to 192.168.0.1**
 
 Screenshot below displays our RDP session to our MGMT02 box!
 
-- insert screenshot of rdp session here
+- Insert Screenshot here
 
 
 # Research and References
