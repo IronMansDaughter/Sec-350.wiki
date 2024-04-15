@@ -2,11 +2,25 @@
 
 # What is Wireguard?
 
-- Explain what it is, the service it provides, and how we will use/benefit from using it for the lab . . . also when recording the demo later mention the references that we "used" to figure this stuff out and how to install it <--- Janelle or Liam talk about this in the demo video recording. 
+WireGuard is a VPN protocol and a software implementation of that protocol developed by Jason A. Donenfeld intended for easy installation and management. It is an open-source project that allows users to create secure encrypted connections over the internet and is even cross platform across Linux and Windows. Protocols and cryptography that are used include the Noise protocol framework, Curve25519, ChaCha20, Poly1305, BLAKE2, SipHash24, HKDF, and secure trusted constructions.
+
+# How does it work?
+
+WireGuard functions by having a server and clients starting off with a key exchange for authentication where each device generates a public and private key. When the two devices want to establish a connection, they exchange public keys to authenticate each other. After the authentication process, WireGuard establishes a session key using a handshake protocol. This session key is used for encrypting and decrypting the data transmitted between the client and server. WireGuard next creates a secure tunnel between the two devices over the internet encapsulating IP packets over UDP with each client being assigned a WireGuard interface behaving like a network interface. A concept called Cryptokey Routing is used by WireGuard by associating public keys with a list of allowed tunnel IP addresses for each peer which is called a Cryptokey Routing Table. 
+
+# What will we be using it for?
+
+We will be deploying Wireguard to our Jump VM for our newly hired network administrator Tanisha. Our Jump VM will be the server and Tanisha’s home computer is the client. She will connect to the VPN then be able to RDP into MGMT2 where she can remotely manage the network. 
 
 # Pros and Cons 
 
-- Insert a table here that tells about some of the pros and cons of wireguard and why people should use it
+
+Pros| Cons
+-- | -- 
+Simple configuration/implementation | Large scale deployment
+Open Source | Limited Protocol Support
+Cross platform between Linux and Windows | Dependency on UDP
+Strong Security
 
 # Setting Up MGMT02
 
@@ -209,6 +223,15 @@ https://docs.vyos.io/en/equuleus/configuration/interfaces/wireguard.html#firewal
 https://protonvpn.com/support/port-forwarding-manual-setup/#:~:text=1.-,Sign%20in%20to%20your%20Proton%20VPN%20Account%20and%20go%20to,(port%20forwarding)%20is%20enabled.
 
 https://www.reddit.com/r/WireGuard/comments/d3thxp/port_forwarding_on_the_router_with_wireguard_is/
+
+https://www.wireguard.com/
+
+https://nordvpn.com/blog/vpn-wireguard/#:~:text=WireGuard%20is%20a%20very%20secure,brute%20force%20WireGuard's%20encryption%20keys.
+
+https://www.techradar.com/vpn/what-is-wireguard
+
+
+
 
 
 
