@@ -187,6 +187,7 @@ First things first, we need to transfer the client.conf file from the jump box t
 
 <img width="1134" alt="image" src="https://github.com/IronMansDaughter/Sec-350/assets/90567442/497c4da2-eec3-4ebc-ba25-0122bfd451b4">
 
+
 **Installing Wireguard**
 
           (New-Object Net.WebClient).DownloadFile("https://download.wireguard.com/windows-client/wireguard-installer.exe", "$env:temp\wireguard-installer.exe") | Start-Process "$env:temp\wireguard-installer.exe"
