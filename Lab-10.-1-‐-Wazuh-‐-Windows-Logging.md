@@ -139,6 +139,6 @@ Now pretty much do the same stuff to add mgmt02 to wazuh ... you can also use sf
 
 ![image](https://github.com/IronMansDaughter/Sec-350/assets/90567442/5b638c22-d5a5-40b5-b3e5-91d7cbfabb7e)
 
-Reflection/Troubleshooting:
+## Reflection/Troubleshooting:
 
-The lab went well overall...it's almost 3:30 am and I'm tired lol. I few bugs but just thought about them logically and then they fixed themselves. As for the wazuh installer on mgmt02...I literally just typed it, it wasn't that long and I managed to type it first time without any errors. I'm so excited to go to bed since I have work in the morning and then more homework and finals... yay 😭 
+The lab went well overall...it's almost 3:30 am and I'm tired lol. I had a few bugs, but just thought about them logically and then they fixed themselves. As for getting the Wazuh installer on mgmt02...I literally just typed it, it wasn't that long and I managed to type it first time without any errors. I'm so excited to go to bed since I have work in the morning and then more homework and finals... yay 😭 
